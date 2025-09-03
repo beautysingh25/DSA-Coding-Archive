@@ -10,4 +10,4 @@ This repository contains my practice solutions for Data Structures and Algorithm
 
 ## How to Use
 1. Clone the repository:
-git clone https://github.com/your-username/dsa-practice.git
+git clone https://github.com/beautysingh25/DSA-Coding-Archive.git
